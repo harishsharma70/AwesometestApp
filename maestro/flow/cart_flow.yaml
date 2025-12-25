@@ -1,0 +1,33 @@
+appId: com.awesometask
+---
+- launchApp
+- assertVisible: "Home"
+
+# Scroll to find and tap the 4th product button
+- scrollUntilVisible:
+    element:
+      id: "product_4_add_button"
+    direction: DOWN
+    timeout: 5000
+- assertVisible:
+    id: "product_4_add_button"
+- tapOn:
+    id: "product_4_add_button"
+
+- tapOn:
+    id: "cart_icon"
+
+- waitForAnimationToEnd
+
+- assertVisible: "Cart"
+
+- tapOn:
+    id: "cart_item_delete_4"
+
+- assertVisible:
+    id: "cart_empty_message"
+
+- tapOn:
+    id: "back_button"
+
+- assertVisible: "Home"

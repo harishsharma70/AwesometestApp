@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "176710826142",
+    "project_id": "awesometask-c06e0",
+    "storage_bucket": "awesometask-c06e0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:176710826142:android:81d87318df79f65513638f",
+        "android_client_info": {
+          "package_name": "com.awesometask"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGxo4KQfJohPcfdaWdmKyZLlNo93Rkkus"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
